@@ -11,9 +11,10 @@ on:
 jobs:
   download-artifact-lint:
     runs-on: ${{ inputs.os }}
+    # TODO: Add more browsers here after migrating from Cypress to Playwright.
     strategy:
       matrix:
-        browser: [chrome, firefox, edge]
+        browser: [chrome]
       fail-fast: false
 
     steps:
